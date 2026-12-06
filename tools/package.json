@@ -1,0 +1,12 @@
+{
+  "name": "lore-cairns-gallery-tools",
+  "private": true,
+  "type": "module",
+  "description": "Local-only tooling for the Cairns gallery. Nothing here ships to the published site.",
+  "scripts": {
+    "images": "node build-images.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

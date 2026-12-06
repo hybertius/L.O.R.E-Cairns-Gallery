@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>L.O.R.E. Cairns — The Gallery</title>
+    <meta
+      name="description"
+      content="Pictures kept beside the Cairns archive — landmarks from The Library, The Observatory and the signs along the way."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#rooms">Skip to the pictures</a>
+
+    <header class="masthead">
+      <div class="wrap">
+        <p class="eyebrow">L.O.R.E. — The Cairns</p>
+        <h1>The Gallery</h1>
+        <p class="tagline">
+          Pictures kept beside the stones. Each one is a landmark — click it to see it at size.
+        </p>
+        <ul class="sister">
+          <li><a href="https://hybertius.github.io/lore-cairns/archive/">The Archive</a></li>
+          <li><a href="https://hybertius.github.io/L.O.R.E-Cairns-Wiki/">The Wiki</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <nav aria-label="Rooms">
+        <ul class="room-nav" id="room-nav"></ul>
+      </nav>
+
+      <main id="rooms">
+        <p class="status">Walking out to fetch the pictures…</p>
+      </main>
+
+      <section class="postcard" id="media" hidden>
+        <h2>The Postcard</h2>
+        <p>One moving thing, kept with the still ones.</p>
+        <div id="media-items"></div>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>No required route. Wander at your own pace.</p>
+        <p>
+          Originals stay offline at full size. What hangs here is sized for the walk —
+          <span id="foot-count"></span>
+        </p>
+        <p class="signature">Hung by Sloth and Qoder, together — the pictures were here first.</p>
+      </div>
+    </footer>
+
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lb-title"
+      hidden
+    >
+      <div class="lightbox-bar">
+        <span id="lb-counter"></span>
+        <button class="lb-btn" id="lb-close" type="button">Close</button>
+      </div>
+
+      <figure class="lightbox-figure">
+        <img id="lb-img" src="" alt="" />
+      </figure>
+
+      <div class="lightbox-cap">
+        <h3 id="lb-title"></h3>
+        <p class="caption" id="lb-caption" hidden></p>
+        <ul class="appears-in" id="lb-appears" hidden></ul>
+      </div>
+
+      <div class="lightbox-nav">
+        <button class="lb-btn" id="lb-prev" type="button">← Previous</button>
+        <button class="lb-btn" id="lb-next" type="button">Next →</button>
+      </div>
+    </div>
+
+    <script type="module" src="gallery.js"></script>
+  </body>
+</html>
