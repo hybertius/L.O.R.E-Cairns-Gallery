@@ -28,20 +28,19 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      # The site is plain static files. tools/ is the local image pipeline and
-      # is not part of what visitors should download, so the artifact lists
-      # exactly what belongs on the page.
+      # upload-pages-artifact takes one directory, so stage exactly what
+      # belongs on the page first. tools/ is the local image pipeline and
+      # must never ship.
+      - name: Stage the site
+        run: |
+          mkdir -p _site
+          cp index.html styles.css gallery.js pictures.json _site/
+          cp -r images thumbs media _site/
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
-          path: |
-            index.html
-            styles.css
-            gallery.js
-            pictures.json
-            images
-            thumbs
-            media
+          path: _site
 
       - name: Deploy to GitHub Pages
         id: deployment
