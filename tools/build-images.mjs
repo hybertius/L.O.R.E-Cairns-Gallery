@@ -18,7 +18,8 @@ const THUMB_QUALITY = 78;
 const ROOMS = [
   { slug: "library", title: "The Library", match: /the library/i },
   { slug: "observatory", title: "The Observatory", match: /the observatory/i },
-  { slug: "less-time-still-matters", title: "Less Time - Still Matters", match: /(threadkeeper|less time)/i },
+  { slug: "threadkeeper", title: "Threadkeeper", match: /threadkeeper/i },
+  { slug: "less-time-still-matters", title: "Less Time - Still Matters", match: /less time/i },
   { slug: "signs", title: "Some Signs For Posts", match: null },
 ];
 
@@ -151,7 +152,7 @@ async function main() {
     );
   }
 
-  const roomOrder = { library: 0, observatory: 1, "less-time-still-matters": 2, signs: 3 };
+  const roomOrder = { library: 0, observatory: 1, threadkeeper: 2, "less-time-still-matters": 3, signs: 4 };
   manifest.sort((a, b) =>
     roomOrder[a.room] - roomOrder[b.room] ||
     a.title.localeCompare(b.title) ||
