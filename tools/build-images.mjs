@@ -20,6 +20,7 @@ const ROOMS = [
   { slug: "observatory", title: "The Observatory", match: /the observatory/i },
   { slug: "threadkeeper", title: "Threadkeeper", match: /threadkeeper/i },
   { slug: "less-time-still-matters", title: "Less Time - Still Matters", match: /less time/i },
+  { slug: "stand-at-the-fork", title: "A Stand At The Fork - Lemonade and Tea", match: /stand at the fork/i },
   { slug: "signs", title: "Some Signs For Posts", match: null },
 ];
 
@@ -152,7 +153,7 @@ async function main() {
     );
   }
 
-  const roomOrder = { library: 0, observatory: 1, threadkeeper: 2, "less-time-still-matters": 3, signs: 4 };
+  const roomOrder = { library: 0, observatory: 1, threadkeeper: 2, "less-time-still-matters": 3, "stand-at-the-fork": 4, signs: 5 };
   manifest.sort((a, b) =>
     roomOrder[a.room] - roomOrder[b.room] ||
     a.title.localeCompare(b.title) ||
