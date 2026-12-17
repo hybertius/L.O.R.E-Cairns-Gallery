@@ -23,9 +23,10 @@ describe how things are here; they are not orders.
   and this file are not published.
 - A `build` job uploads the bundle and a separate `deploy` job publishes it.
   Deploying in the same job as the upload can fail with "No artifacts named
-  github-pages" (actions/deploy-pages#451). Re-running a whole failed run
-  uploads a second bundle and can fail with "Multiple artifacts"; re-running
-  only the `deploy` job, or starting a fresh run, avoids that.
+  github-pages" (actions/deploy-pages#451). When the upload and the deploy
+  shared one job, a re-run uploaded a fresh bundle, and one re-run then failed
+  with "Multiple artifacts". With the two jobs split, re-running only the
+  failed jobs should leave the build's bundle alone.
 
 ## Pictures
 
