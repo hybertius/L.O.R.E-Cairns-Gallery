@@ -589,18 +589,18 @@
       "source": "Some Signs For Posts\\A Stand At The Fork - Lemonade and Tea\\03 Dawn After.png"
     },
     {
-      "id": "03-dawn-after-marks",
+      "id": "03-dawn-after-marks-upscale",
       "title": "03 Dawn After Marks",
-      "variant": null,
+      "variant": "upscale",
       "room": "stand-at-the-fork",
       "caption": "",
       "appearsIn": [],
-      "display": "images/stand-at-the-fork/03-dawn-after-marks.webp",
-      "thumb": "thumbs/stand-at-the-fork/03-dawn-after-marks.webp",
+      "display": "images/stand-at-the-fork/03-dawn-after-marks-upscale.webp",
+      "thumb": "thumbs/stand-at-the-fork/03-dawn-after-marks-upscale.webp",
       "width": 2048,
       "height": 1365,
       "bytes": 558194,
-      "source": "Some Signs For Posts\\A Stand At The Fork - Lemonade and Tea\\03 Dawn After Marks.png"
+      "source": "Some Signs For Posts\\A Stand At The Fork - Lemonade and Tea\\03 Dawn After Marks Upscale.png"
     },
     {
       "id": "04-what-the-sign-sees",
@@ -617,18 +617,18 @@
       "source": "Some Signs For Posts\\A Stand At The Fork - Lemonade and Tea\\04 What The Sign Sees.png"
     },
     {
-      "id": "04-what-the-sign-sees-front",
+      "id": "04-what-the-sign-sees-front-upscale",
       "title": "04 what the sign sees front",
-      "variant": null,
+      "variant": "upscale",
       "room": "stand-at-the-fork",
       "caption": "",
       "appearsIn": [],
-      "display": "images/stand-at-the-fork/04-what-the-sign-sees-front.webp",
-      "thumb": "thumbs/stand-at-the-fork/04-what-the-sign-sees-front.webp",
+      "display": "images/stand-at-the-fork/04-what-the-sign-sees-front-upscale.webp",
+      "thumb": "thumbs/stand-at-the-fork/04-what-the-sign-sees-front-upscale.webp",
       "width": 2048,
       "height": 1365,
       "bytes": 402180,
-      "source": "Some Signs For Posts\\A Stand At The Fork - Lemonade and Tea\\04 what the sign sees front.png"
+      "source": "Some Signs For Posts\\A Stand At The Fork - Lemonade and Tea\\04 what the sign sees front Upscale.png"
     },
     {
       "id": "05-observatory-beyond",
@@ -673,18 +673,18 @@
       "source": "Some Signs For Posts\\A Stand At The Fork - Lemonade and Tea\\Glass Winter 02 Blue Dusk.png"
     },
     {
-      "id": "glass-winter-02-blue-dusk-up",
-      "title": "Glass Winter 02 Blue Dusk Up",
-      "variant": null,
+      "id": "glass-winter-02-blue-dusk-upscale",
+      "title": "Glass Winter 02 Blue Dusk",
+      "variant": "upscale",
       "room": "stand-at-the-fork",
       "caption": "",
       "appearsIn": [],
-      "display": "images/stand-at-the-fork/glass-winter-02-blue-dusk-up.webp",
-      "thumb": "thumbs/stand-at-the-fork/glass-winter-02-blue-dusk-up.webp",
+      "display": "images/stand-at-the-fork/glass-winter-02-blue-dusk-upscale.webp",
+      "thumb": "thumbs/stand-at-the-fork/glass-winter-02-blue-dusk-upscale.webp",
       "width": 2048,
       "height": 1365,
       "bytes": 372058,
-      "source": "Some Signs For Posts\\A Stand At The Fork - Lemonade and Tea\\Glass Winter 02 Blue Dusk Up.png"
+      "source": "Some Signs For Posts\\A Stand At The Fork - Lemonade and Tea\\Glass Winter 02 Blue Dusk Upscale.png"
     },
     {
       "id": "lemonade-stand-with-teakettle",
