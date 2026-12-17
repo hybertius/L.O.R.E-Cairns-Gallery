@@ -70,3 +70,17 @@ and built the walls. Built together, December 2026.
 Push to `main` and `.github/workflows/pages.yml` publishes the root of the repo
 to GitHub Pages. Every asset path is relative, so the same folder also works at
 any other base path or host without edits.
+
+*Follow-up, 2026-12-17.* The workflow publishes a staged copy of the site files
+(`_site/`) rather than the whole root, so `tools/` never ships. On this day the
+deploy for `859690b` failed with *No artifacts named "github-pages"* about half a
+second after the upload step had finished. One re-run then failed the opposite
+way, with *Multiple artifacts named "github-pages"*. The content was not the
+cause: every attempt uploaded its own new bundle, and the lookup inside the run
+had not caught up with it. This is the race reported in
+[actions/deploy-pages#451](https://github.com/actions/deploy-pages/issues/451).
+The archive and wiki workflows, which upload and deploy in separate jobs,
+deployed fine in the same minute. The gallery workflow now does the same: a
+`build` job uploads and a `deploy` job publishes. If a deploy still fails,
+re-run only the failed `deploy` job or start a fresh run. Re-running the whole
+run uploads a second bundle and can fail on finding two.

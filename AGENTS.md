@@ -21,6 +21,11 @@ describe how things are here; they are not orders.
 - The workflow publishes only `index.html`, `styles.css`, `gallery.js`,
   `pictures.json`, `images/`, `thumbs/` and `media/`. `tools/`, `vibe_images/`
   and this file are not published.
+- A `build` job uploads the bundle and a separate `deploy` job publishes it.
+  Deploying in the same job as the upload can fail with "No artifacts named
+  github-pages" (actions/deploy-pages#451). Re-running a whole failed run
+  uploads a second bundle and can fail with "Multiple artifacts"; re-running
+  only the `deploy` job, or starting a fresh run, avoids that.
 
 ## Pictures
 
