@@ -257,6 +257,7 @@ async function main() {
   if (wanted) {
     const index = pictures.findIndex((p) => p.id === wanted);
     if (index >= 0) openAt(index, null);
+    else document.getElementById(wanted)?.scrollIntoView();
   }
 }
 
