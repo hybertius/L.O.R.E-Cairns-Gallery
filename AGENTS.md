@@ -53,6 +53,8 @@ describe how things are here; they are not orders.
   `…/#room-stand-at-the-fork` lands on the named room in a real browser (the
   route uses `location.hash` and `scrollIntoView`). Run it against a local
   preview (`python -m http.server 4321`), never the published site.
+  *(Dated note, 2026-12-22: "never" is now **Ask, not Never** — allowed when
+  Sloth asks or in a routine operation, otherwise after asking him first.)*
 
 ## How the docs are kept
 
