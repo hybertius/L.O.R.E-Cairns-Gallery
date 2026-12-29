@@ -38,6 +38,18 @@ describe how things are here; they are not orders.
   replaces the other, and the larger file does not outrank the smaller one.
 - Re-running the pipeline does not keep `caption` or `appearsIn`, so those are
   added to the manifest after generation.
+- *(Dated note, 2026-12-29: **The Atelier** is Art-ish Alice's room, filed at
+  `Some Signs For Posts/The Atelier`, and it hangs between the stand and the
+  loose signs. Alice's names are working names — `04-the-tree-holds-its-sentence-pass01`
+  — so this room's `title`, `variant` and array order are set in `pictures.json`
+  after generation and a re-run resets them, like `caption`.
+  `tools/set-atelier-titles.mjs` puts them back, keyed by picture id. The two
+  `The-atelier-signature` passes hang last on purpose: that is where her
+  signature sits, as pictures rather than as text.)*
+- *(Same date: a file name ending in the word `up` is read as an upscale, so
+  Alice's `… up.png` passes carry the `upscale` tag instead of a title ending in
+  "Up". `upscale`/`upscaled` keep matching as before, without a word boundary,
+  so `Promptys Badgeupscaled` still splits the way it did.)*
 
 ## Routes
 

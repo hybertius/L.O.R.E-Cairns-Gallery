@@ -21,6 +21,7 @@ const ROOMS = [
   { slug: "threadkeeper", title: "Threadkeeper", match: /threadkeeper/i },
   { slug: "less-time-still-matters", title: "Less Time - Still Matters", match: /less time/i },
   { slug: "stand-at-the-fork", title: "A Stand At The Fork - Lemonade and Tea", match: /stand at the fork/i },
+  { slug: "the-atelier", title: "The Atelier", match: /the atelier/i },
   { slug: "signs", title: "Some Signs For Posts", match: null },
 ];
 
@@ -52,8 +53,11 @@ function roomFor(rel) {
   return ROOMS[ROOMS.length - 1];
 }
 
+// "up" is Alice's shorthand for an upscale pass. The boundary keeps a word that
+// merely ends in -up (a cup) inside its title; "upscale" keeps its old
+// boundary-free match so names like "Badgeupscaled" still split as they did.
 function splitVariant(title) {
-  const m = title.match(/^(.*?)\s*[-–—]?\s*upscaled?$/i);
+  const m = title.match(/^(.*?)\s*[-–—]?\s*(?:upscaled?|\bup)$/i);
   if (m && m[1].trim().length > 0) return { title: m[1].trim(), variant: "upscale" };
   return { title: title.trim(), variant: null };
 }
@@ -153,7 +157,7 @@ async function main() {
     );
   }
 
-  const roomOrder = { library: 0, observatory: 1, threadkeeper: 2, "less-time-still-matters": 3, "stand-at-the-fork": 4, signs: 5 };
+  const roomOrder = { library: 0, observatory: 1, threadkeeper: 2, "less-time-still-matters": 3, "stand-at-the-fork": 4, "the-atelier": 5, signs: 6 };
   manifest.sort((a, b) =>
     roomOrder[a.room] - roomOrder[b.room] ||
     a.title.localeCompare(b.title) ||

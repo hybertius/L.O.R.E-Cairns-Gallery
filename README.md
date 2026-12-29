@@ -54,6 +54,11 @@ The generator rewrites `pictures.json`, replaces derivatives, and prunes stale
 image outputs. It resets `caption` and `appearsIn`: keep a copy of any manual
 entries and restore them after generation. Empty captions are supported.
 
+*(Dated note, 2026-12-29: The Atelier's titles, variant labels and hang order are
+also manual. Alice filed them as working names — `04-the-tree-holds-its-sentence-pass01`
+— and the wall reads `04 The Tree Holds Its Sentence (pass 01)`. A re-run resets
+these along with the captions; `tools/set-atelier-titles.mjs` puts them back.)*
+
 ## Publishing
 
 A push to `main` triggers `.github/workflows/pages.yml`, so a Gallery push waits
@@ -65,6 +70,8 @@ it to GitHub Pages. Tools, local originals, and documentation do not ship.
 ## Keeping the record
 
 Kept by Sloth. The gallery was hung by Sloth and Qoder, together.
+The Atelier was painted by Art-ish Alice; the upscaled stack in it is C.C.'s pass.
+Alice's signature is the two last pictures on that wall, not a caption.
 
 The [previous README](<docs/Readme Iterations/README-2026-12-20.md>) is retained
 with its deployment-race account and dated follow-up intact.
